@@ -1,0 +1,86 @@
+name: 不具合報告（Bug report）
+description: 正常に動作しない、表示が崩れる、配置情報に誤りがあるなどの不具合を報告する
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        不具合のご報告ありがとうございます！
+        投稿内容は**公開**されますので、個人情報や非公開URLを含めないようご注意ください。
+
+  - type: input
+    id: event_name
+    attributes:
+      label: 対象イベント・ページ
+      description: 問題が発生したイベント名やページのURLがあれば記入してください。
+      placeholder: 例：文学フリマ京都11 / 名古屋コミティア70 / トップページ
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 発生している事象
+      description: 何が起きたかをできるだけ具体的に教えてください。
+      placeholder: 例：スマホでベクターマップを拡大すると画面が真っ白になる
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順
+      description: 事象を再現するための手順を記入してください。
+      placeholder: |
+        1. ○○のページを開く
+        2. △△をタップする
+        3. □□が表示される
+    validations:
+      required: false
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待する動作
+      description: 本来どう動いてほしいかを記入してください。
+    validations:
+      required: false
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: ご利用端末
+      options:
+        - スマートフォン（iOS / iPhone）
+        - スマートフォン（Android）
+        - PC（Windows）
+        - PC（macOS）
+        - タブレット（iPad / Android）
+        - その他
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: ご利用ブラウザ
+      placeholder: 例：Safari / Chrome / LINEアプリ内ブラウザ / Edge
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: スクリーンショット・補足（任意）
+      description: 画面のスクリーンショットがあればドラッグ＆ドロップで添付できます（個人情報が映り込まないようご注意ください）。
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: 投稿前の確認
+      options:
+        - label: 投稿内容が公開されることを理解し、個人情報・機密情報を含めていないことを確認しました
+          required: true

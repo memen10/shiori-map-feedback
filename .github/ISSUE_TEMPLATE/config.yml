@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Shiori-map（サービス本体）
+    url: https://shiori-map.pages.dev
+    about: しおりマップを開く
+  - name: 免責事項・ご利用上の注意
+    url: https://shiori-map.pages.dev/disclaimer
+    about: 非公式ツールとしての取り扱いやデータ保存仕様について確認する

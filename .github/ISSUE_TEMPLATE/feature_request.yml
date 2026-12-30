@@ -1,0 +1,56 @@
+name: 機能要望・改善提案（Feature request）
+description: 新機能のアイデア、使いやすさの改善提案、新規イベントの追加リクエストを送る
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        機能要望・改善のご提案ありがとうございます！
+        投稿内容は**公開**されますので、個人情報を含めないようご注意ください。
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 要望の種別
+      options:
+        - 新機能の追加
+        - 既存機能の改善・UI調整
+        - 新しいイベントの追加リクエスト
+        - その他
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: 要望の概要
+      description: 実現したい機能や改善内容を教えてください。
+      placeholder: 例：〇〇イベントのしおりマップを追加してほしい / マップにルート表示機能がほしい
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: 背景・利用シーン
+      description: どのような場面で困っているか、どんな課題を解決したいかを教えてください。
+      placeholder: 例：当日会場でスマホを片手に操作するとき、〇〇がやりづらい
+    validations:
+      required: false
+
+  - type: textarea
+    id: details
+    attributes:
+      label: 具体的なアイデア・参考URL（任意）
+      description: 新イベント追加リクエストの場合は、公式サイト・サークル/出店者リスト・会場マップPDFのURLがあると大変助かります。
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: 投稿前の確認
+      options:
+        - label: 投稿内容が公開されることを理解し、個人情報・機密情報を含めていないことを確認しました
+          required: true
