@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: 非公開のお問い合わせフォーム（Google フォーム）
+    url: https://docs.google.com/forms/d/e/1FAIpQLSfh0hqLPbHpycGizOPIpxZbjlDIV_vKiTpTLuXbV7-ibrGfjw/viewform
+    about: 掲載情報の修正・削除依頼や、非公開でのご連絡・GitHubアカウントをお持ちでない方はこちら
   - name: Shiori-map（サービス本体）
     url: https://shiori-map.pages.dev
     about: しおりマップを開く

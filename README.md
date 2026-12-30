@@ -21,7 +21,10 @@
 * 認証情報（パスワード、APIキー、アクセストークンなど）
 * 非公開のURLや、第三者に公開したくないスクリーンショット
 
+非公開での連絡（掲載修正・削除依頼など）や GitHub アカウントをお持ちでない場合は、以下の**お問い合わせフォーム**よりご連絡ください。
+
 ## リンク
 
 * サービス本体: [https://shiori-map.pages.dev](https://shiori-map.pages.dev)
 * 免責事項: [https://shiori-map.pages.dev/disclaimer](https://shiori-map.pages.dev/disclaimer)
+* 非公開お問い合わせフォーム（Google フォーム）: [https://docs.google.com/forms/d/e/1FAIpQLSfh0hqLPbHpycGizOPIpxZbjlDIV_vKiTpTLuXbV7-ibrGfjw/viewform](https://docs.google.com/forms/d/e/1FAIpQLSfh0hqLPbHpycGizOPIpxZbjlDIV_vKiTpTLuXbV7-ibrGfjw/viewform)
